@@ -1,0 +1,1 @@
+Files for computing things to do with richardson varieties
